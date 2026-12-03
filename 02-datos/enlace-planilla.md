@@ -10,11 +10,11 @@
 4. Plan de contactos
 
 ## Fórmulas principales utilizadas
-=SUMA(B5:C5)
-=SUMA(Datos!B5:B32)
-=PROMEDIO(Datos!C5:C32)
-=CONTAR.SI(Clasificación!F5:F32, "Crítico")
-=MAX(Datos!D5:D32) y =MIN(Datos!C5:C32)
+-=SUMA(B5:C5)
+-=SUMA(Datos!B5:B32)
+-=PROMEDIO(Datos!C5:C32)
+-=CONTAR.SI(Clasificación!F5:F32, "Crítico")
+-=MAX(Datos!D5:D32) y =MIN(Datos!C5:C32)
 
 ## Gráfico
 Qué muestra: 
