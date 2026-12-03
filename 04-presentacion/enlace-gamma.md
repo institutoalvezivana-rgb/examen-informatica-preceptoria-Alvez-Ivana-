@@ -9,5 +9,5 @@
 4. Qué vamos a hacer desde la escuela
 5. Qué podemos hacer juntos con las familias
 6. Contactos y canales de comunicación
-
+ 
 **Importante:** sin nombres, sin códigos y sin datos de estudiantes en particular.
