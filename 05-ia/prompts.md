@@ -3,22 +3,22 @@
 Registrá **todos** los prompts que usaste durante el examen, en cualquier herramienta (Perplexity, NotebookLM, Claude, Gamma).
 
 ## Prompt 1
-- **Herramienta:**
-- **Etapa:**
+- **Herramienta:** Perplexity
+- **Etapa:** 1
 - **Prompt:**
 - **Qué respondió (resumen):**
 - **Qué acepté / qué corregí y por qué:**
 
 ## Prompt 2
-- **Herramienta:**
-- **Etapa:**
+- **Herramienta:** NotebookLM
+- **Etapa:** 2
 - **Prompt:**
 - **Qué respondió (resumen):**
 - **Qué acepté / qué corregí y por qué:**
 
 ## Prompt 3
-- **Herramienta:**
-- **Etapa:**
+- **Herramienta:** Claude
+- **Etapa:** 3
 - **Prompt:**
 - **Qué respondió (resumen):**
 - **Qué acepté / qué corregí y por qué:**
